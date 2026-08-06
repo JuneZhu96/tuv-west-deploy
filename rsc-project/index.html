@@ -54,7 +54,8 @@ body{font-family:Arial,Helvetica,sans-serif;background:var(--bg);font-size:14px;
   <a href="#ac">New Accreditations</a>
   <a href="#risk">Risk & Incidents</a>
   <a href="#invest">Major Investments</a>
-  <a href="#fin">Financial Scoreboard</a>
+  <a href="#fin">Financial Scoreboard<
+  <a href="#people">Personnel Changes</a>
   <a href="#reg">Regulatory Watch</a>
 </div>
 <div class="main">
@@ -65,6 +66,14 @@ body{font-family:Arial,Helvetica,sans-serif;background:var(--bg);font-size:14px;
 <div class="sec" id="risk"><h2>Risk & Incidents</h2><div class="desc">Regulatory sanctions · Scandals · Compliance failures</div><div class="grid" id="riskG"></div></div>
 <div class="sec" id="invest"><h2>Major Investments</h2><div class="desc">Facility expansion · Capex · Regional growth</div><div class="grid" id="investG"></div></div>
 <div class="sec" id="fin"><h2>Financial Scoreboard</h2><div class="desc">FY2025 annual results · Revenue · Margin · Growth</div><div class="grid" id="finG"></div></div>
+
+<div class="sec" id="people">
+  <h2>Personnel Changes</h2>
+  <div class="desc">CEO appointments · Board changes · Executive moves · Leadership transitions</div>
+  <div class="grid" id="peopleG"></div>
+</div>
+
+<!-- Regulatory -->
 <div class="sec" id="reg"><h2>Regulatory Watch</h2><div class="desc">CNCA/CNAS · TIC Council · New regulations</div><div class="grid"><div style="text-align:center;padding:40px;color:var(--muted)">Pending data source setup</div></div></div>
 </div></div>
 <div class="footer">TÜV Rheinland BS.A · RSC Management Intelligence · Powered by Hermes AI Pipeline</div>
@@ -75,7 +84,14 @@ body{font-family:Arial,Helvetica,sans-serif;background:var(--bg);font-size:14px;
 <script src="data/ac.js?v=1785988656"></script>
 <script src="data/rsk.js?v=1785988656"></script>
 <script src="data/invest.js?v=1785988656"></script>
+<script src="data/people.js"></script>
+<script src="data/fin.js"></script>
+<script src="data/people.js?v=1785988656"></script>
+<script src="data/reg.js?v=1785988656"></script>
+<script src="data/people.js"></script>
 <script src="data/fin.js?v=1785988656"></script>
+<script src="data/people.js?v=1785988656"></script>
+<script src="data/reg.js?v=1785988656"></script>
 <script>
 (function(){
 
@@ -99,6 +115,8 @@ R(d.getElementById('acG'),ac,'Accreditation','ac');
 R(d.getElementById('riskG'),rsk,'Risk','risk');
 R(d.getElementById('investG'),invest,'Investment','ac');
 R(d.getElementById('finG'),fin,'FY2025','st');
+R(d.getElementById('peopleG'),ppl,'People','ac');
+R(d.getElementById('regG'),reg,'Regulatory','risk');
 KPI();
 })();
 </script>

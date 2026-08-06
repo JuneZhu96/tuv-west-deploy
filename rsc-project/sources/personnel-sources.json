@@ -1,0 +1,36 @@
+{
+  "module": "Personnel_人事变动",
+  "version": "FINAL_LOCKED",
+  "lockedDate": "2026-08-07",
+  "totalSignals": 11,
+  "companies": ["TUV SUD","UL Solutions","DNV","BV Marine","ALS","TIC Solutions","Intertek","DAkkS","TUV NORD","Element"],
+  "sources": {
+    "L1A_global_newsroom": {
+      "description": "22家TIC机构全球官网Newsroom",
+      "priority": "HIGH",
+      "channels": ["SGS","BV","Intertek","Eurofins","UL","ALS","TUV SUD","TUV Rheinland","DEKRA","DNV","BSI","TUV NORD","Element","Kiwa","SOCOTEC","LRQA","Applus","Phenna","Normec","Celnor","CERTANIA","Sansidor"]
+    },
+    "L1B_cn_newsroom": {
+      "description": "15家TIC机构中国官网",
+      "priority": "MEDIUM",
+      "note": "中国区2026年无重大人事变动。TUV莱茵夏波上任为2025年4月。ALS中国2019年售给苏伊士。",
+      "channels": ["SGS中国","BV中国","Intertek中国","UL中国","TUV SUD中国","TUV Rheinland中国","DEKRA中国","DNV中国","BSI中国","TUV NORD中国","Kiwa中国","LRQA中国","Applus中国","Eurofins中国","Element中国"]
+    },
+    "L2_exchange_filings": {
+      "description": "交易所公告",
+      "channels": ["ASX(ALS)","LSE(Intertek)","NYSE(UL,TIC Solutions)","Euronext(BV,Eurofins)"]
+    },
+    "L3_industry_media": {
+      "description": "行业+商业媒体",
+      "channels": ["MarineLink","EuropaWire","Riviera Maritime","GuruFocus","TextileFocus"]
+    },
+    "L4_accreditation_bodies": {
+      "description": "认可机构官网",
+      "channels": ["DAkkS","UKAS","COFRAC","TIC Council","TUV Association"]
+    }
+  },
+  "searchQueries": {
+    "EN": ["appoints new CEO president 2026", "executive leadership change 2026", "board of directors appointment 2026"],
+    "CN": ["任命 总裁 总经理 2026", "高管 变动 2026"]
+  }
+}
