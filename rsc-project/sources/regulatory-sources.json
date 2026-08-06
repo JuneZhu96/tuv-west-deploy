@@ -1,0 +1,36 @@
+{
+  "module": "Regulatory_监管动态",
+  "version": "FINAL_LOCKED",
+  "lockedDate": "2026-08-07",
+  "totalSignals": 16,
+  "sources": {
+    "A_standards": {
+      "description": "标准制定机构",
+      "channels": ["ISO","IEC","CEN/CENELEC","BSI(DIN)","SAC(中国)"]
+    },
+    "B_regulators": {
+      "description": "政府监管机构",
+      "channels": ["SAMR","CNCA","EU Commission","FDA","OSHA","EU Battery Reg","EU AI Act"]
+    },
+    "C_accreditation": {
+      "description": "认可机构",
+      "channels": ["ILAC/IAF→Global ACI","UKAS","DAkkS","COFRAC","ANAB","CNAS","European Accreditation(EA)"]
+    },
+    "D_industry": {
+      "description": "行业组织",
+      "channels": ["TIC Council","TUV Association","IATF","IECEE","CertifHy"]
+    },
+    "E_compliance": {
+      "description": "合规情报",
+      "channels": ["WTO TBT Notifications","Compliance Week","Chemical Watch","Enhesa","REACH24H","REACH/RoHS(ECHA)"]
+    },
+    "F_media": {
+      "description": "行业+贸易媒体",
+      "channels": ["SESEC","China Certification","质量与认证"]
+    }
+  },
+  "searchQueries": {
+    "EN": ["new standard ISO IEC 2026 conformity assessment","EU regulation notified body 2026","FDA rule medical device 2026"],
+    "CN": ["CNCA CCC 新规 2026","市场监管总局 检验检测 新规 2026","认证认可 新标准 2026"]
+  }
+}

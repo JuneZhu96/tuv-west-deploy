@@ -1,0 +1,35 @@
+{
+  "module": "Sanctions_重大处罚",
+  "version": "FINAL_LOCKED",
+  "lockedDate": "2026-08-07",
+  "totalSignals": 12,
+  "sources": {
+    "L1_CN": {
+      "description": "中国监管机构处罚公告",
+      "priority": "HIGH",
+      "channels": [
+        {"name": "CNCA公告", "url": "https://www.cnca.gov.cn/zwxx/gg/", "note": "认证机构/CCC实验室撤销暂停公告"},
+        {"name": "CNAS最新通知", "url": "https://www.cnas.org.cn/zxzx/zxtz/", "note": "认可资格处置、专项监督通报、典型案例"},
+        {"name": "SAMR", "url": "https://www.samr.gov.cn/", "note": "检验检测机构抽查通报、法规修订"}
+      ]
+    },
+    "L2_CN_media": {
+      "description": "中国行业媒体",
+      "channels": [
+        {"name": "质量与认证", "url": "https://www.zljweb.com/"},
+        {"name": "仪器信息网", "url": "https://bbs.instrument.com.cn/"},
+        {"name": "新浪财经", "url": "https://finance.sina.com.cn/"}
+      ]
+    },
+    "L3_UK": {
+      "description": "英国认可制裁",
+      "channels": [
+        {"name": "UKAS制裁列表", "url": "https://www.ukas.com/customer-area/sanctions/", "note": "实时公开、每周更新"}
+      ]
+    }
+  },
+  "searchQueries": {
+    "CN": ["site:cnca.gov.cn 撤销 暂停 2026", "site:cnas.org.cn 专项监督 撤销 2026"],
+    "EN": ["site:ukas.com sanctions suspension 2026"]
+  }
+}

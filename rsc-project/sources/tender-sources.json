@@ -1,0 +1,61 @@
+{
+  "module": "Tender_Intelligence_招标情报",
+  "version": "FINAL_LOCKED",
+  "lockedDate": "2026-08-07",
+  "platforms": ["jianyu360.cn", "bidcenter.com.cn(采招网)", "qianlima.com(千里马)"],
+  "searchRounds": 10,
+  "totalSample": "100+",
+  "validSignals": "40+",
+  "monitoringTargets": {
+    "TIC_international": {
+      "description": "国际TIC机构中国公招市场活动",
+      "companies": [
+        {"name": "SGS(通标标准技术服务)", "activity": "HIGH", "bids": "5+", "market": "山东/北京/上海"},
+        {"name": "TÜV Rheinland(莱茵检测认证)", "activity": "MEDIUM", "bids": "14+", "market": "上海/大连/天津"},
+        {"name": "TÜV SÜD(南德认证检测)", "activity": "LOW", "bids": "3", "market": "天津/吉林"},
+        {"name": "Bureau Veritas(必维)", "activity": "NONE", "bids": "0"},
+        {"name": "Intertek(天祥)", "activity": "NONE", "bids": "0"},
+        {"name": "DEKRA(德凯)", "activity": "NONE", "bids": "0"},
+        {"name": "UL/DNV/Eurofins/Kiwa/BSI/LRQA", "activity": "NONE", "bids": "0"}
+      ]
+    },
+    "TIC_domestic": {
+      "description": "本土TIC机构（竞对标杆）",
+      "companies": [
+        {"name": "中检系(CCIC)", "activity": "HIGHEST", "note": "政府检测市场最大玩家"},
+        {"name": "华测检测(CTI)", "activity": "HIGH", "note": "第二梯队代表"},
+        {"name": "名成腾德/广西民生/宁夏筑之信", "activity": "MEDIUM", "note": "各地本土龙头"}
+      ]
+    },
+    "consulting": {
+      "description": "国际咨询机构（非TIC竞对参照系）",
+      "companies": [
+        {"name": "德勤(Deloitte)", "activity": "HIGH", "bids": "6+", "note": "¥778万品牌咨询"},
+        {"name": "普华永道(PwC/Strategy&)", "activity": "MEDIUM", "bids": "2", "note": "国药器械¥190万"},
+        {"name": "埃森哲(Accenture)", "activity": "MEDIUM", "bids": "4", "note": "国网信通JV"},
+        {"name": "安永(EY)", "activity": "LOW"},
+        {"name": "毕马威(KPMG)", "activity": "LOW"},
+        {"name": "麦肯锡/BCG/贝恩(MBB)", "activity": "NONE", "note": "不走政府采购渠道"}
+      ]
+    }
+  },
+  "keyFindings": {
+    "1": "国际TIC在中国公招市场几乎不存在——10家仅3家有中标记录，7家为零",
+    "2": "SGS是唯一有规模的外资TIC，TÜV莱茵在采招网有12条但金额不详",
+    "3": "中检系+华测占政府采购绝对主导",
+    "4": "四大(尤其德勤)在国际咨询采购中远比TIC活跃",
+    "5": "MBB不走政府采购渠道，零记录",
+    "6": "食品/环境检测是最大招标品类"
+  },
+  "sources": {
+    "primary": [
+      {"name": "剑鱼360", "url": "https://www.jianyu360.cn", "note": "最大聚合平台，需登录看详情"},
+      {"name": "采招网", "url": "https://www.bidcenter.com.cn", "note": "TÜV莱茵主要活跃平台"},
+      {"name": "千里马招标网", "url": "https://www.qianlima.com"}
+    ],
+    "secondary": [
+      {"name": "中国政府采购网", "url": "https://www.ccgp.gov.cn", "note": "官方平台，国际TIC数据极少"}
+    ],
+    "searchStrategy": "每月批量搜索各平台+TIC公司关键词→筛选中标记录→汇总趋势"
+  }
+}

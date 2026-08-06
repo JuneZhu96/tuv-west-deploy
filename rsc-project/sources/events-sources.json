@@ -1,0 +1,39 @@
+{
+  "module": "Events_行业协会活动",
+  "version": "FINAL_LOCKED",
+  "lockedDate": "2026-08-07",
+  "totalSignals": 10,
+  "sources": {
+    "L1_tic_council": {
+      "description": "TIC Council全球 — 行业核心组织",
+      "priority": "HIGH",
+      "channels": [
+        {"name": "TIC Council Events", "url": "https://www.tic-council.org/news-and-events", "note": "年会·峰会·Webinar·区域Summit"},
+        {"name": "TIC Summit注册", "url": "https://tic-council.idloom.events/"},
+        {"name": "TIC Council India", "url": "https://www.tic-council.org/regions/india"},
+        {"name": "TIC Council Americas", "url": "https://www.tic-council.org/regions/americas"}
+      ]
+    },
+    "L2_accreditation_bodies": {
+      "description": "国家认可机构行业活动",
+      "channels": [
+        {"name": "ANAB ACAS", "url": "https://anab.ansi.org/", "note": "Conformity Assessment Symposium"},
+        {"name": "CNAS", "url": "https://www.cnas.org.cn", "note": "世界认可日·委员会会议·培训"}
+      ]
+    },
+    "L3_wto": {
+      "description": "WTO TBT委员会",
+      "channels": [
+        {"name": "WTO TBT", "url": "https://www.wto.org/", "note": "技术性贸易壁垒委员会会议"}
+      ]
+    },
+    "L4_cn_industry": {
+      "description": "中国行业协会媒体",
+      "channels": [
+        {"name": "质量与认证杂志社", "url": "https://www.cqn.com.cn/"},
+        {"name": "国际检博会", "url": "https://www.ciq.org.cn/"},
+        {"name": "中国出入境检验检疫协会", "url": "https://www.ciq.org.cn/"}
+      ]
+    }
+  }
+}
