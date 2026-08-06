@@ -1,0 +1,31 @@
+{
+  "module": "Financial_财务信息",
+  "version": "FINAL_LOCKED",
+  "lockedDate": "2026-08-07",
+  "totalSignals": 10,
+  "companies": ["SGS","BV","Intertek","Eurofins","ALS","UL Solutions","TÜV SÜD","TÜV Rheinland","DEKRA","DNV"],
+  "sources": {
+    "L1_annualReports": {
+      "description": "各公司FY2025年报/H1 2026半年报——唯一信源",
+      "priority": "HIGH",
+      "channels": [
+        {"company": "SGS", "url": "https://www.sgs.com/en/investors", "period": "FY2025 Feb 2026"},
+        {"company": "Bureau Veritas", "url": "https://group.bureauveritas.com/investors", "period": "FY2025 Feb 2026"},
+        {"company": "Intertek", "url": "https://www.intertek.com/investors/", "period": "FY2025 Mar 2026"},
+        {"company": "Eurofins", "url": "https://www.eurofins.com/investors/", "period": "FY2025 Jan 2026"},
+        {"company": "ALS", "url": "https://www.alsglobal.com/en/investors", "period": "FY2026 May 2026"},
+        {"company": "UL Solutions", "url": "https://ir.ul.com/", "period": "FY2025 Feb 2026"},
+        {"company": "TÜV SÜD", "url": "https://www.annualreport.tuvsud.com", "period": "FY2025 May 2026"},
+        {"company": "TÜV Rheinland", "url": "https://www.tuv.com/press/", "period": "FY2025 Apr 2026"},
+        {"company": "DEKRA", "url": "https://www.dekra.com/en/investors/", "period": "FY2025 Apr 2026"},
+        {"company": "DNV", "url": "https://www.dnv.com/annualreport", "period": "FY2025 Mar 2026"}
+      ]
+    },
+    "L2_earningsAggregators": {
+      "description": "财报聚合平台（辅助验证）",
+      "channels": ["Yahoo Finance", "SimplyWallSt", "Quartr", "Investing.com", "Kalkine"]
+    }
+  },
+  "keyMetrics": ["Revenue", "Organic Growth %", "Operating Margin", "EPS Growth", "Cash Flow"],
+  "updateFrequency": "半年度（半年报+年报发布时更新）"
+}
