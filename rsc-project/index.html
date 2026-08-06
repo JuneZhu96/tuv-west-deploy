@@ -70,40 +70,36 @@ body{font-family:Arial,Helvetica,sans-serif;background:var(--bg);font-size:14px;
 <div class="footer">TÜV Rheinland BS.A · RSC Management Intelligence · Powered by Hermes AI Pipeline</div>
 
 <script>var d=document;var m=[];</script>
-<script src="data/ma.js"></script>
-<script src="data/st.js"></script>
-<script src="data/ac.js"></script>
-<script src="data/risk.js"></script>
-<script src="data/invest.js"></script>
-<script src="data/fin.js"></script>
+<script src="data/ma.js?v=1785988656"></script>
+<script src="data/st.js?v=1785988656"></script>
+<script src="data/ac.js?v=1785988656"></script>
+<script src="data/rsk.js?v=1785988656"></script>
+<script src="data/invest.js?v=1785988656"></script>
+<script src="data/fin.js?v=1785988656"></script>
 <script>
 (function(){
+
 function R(g,data,tag,cls){
-  if(!g)return;
+  if(!g||!data||!data.length)return;
   g.innerHTML=data.map(function(x){
     var h=x.u.replace(/^https?:\/\//,'').split('/')[0];
     return '<div class=card><div class=head><h3>'+x.h+'</h3><span class=tag '+cls+'>'+tag+'</span></div><p>'+x.s+'</p><div class=src><a href='+x.u+' target=_blank>'+h+'</a></div></div>';
   }).join('');
   m.push({tag:tag,n:data.length});
 }
-
-function buildKPI(){
+function KPI(){
   var h='';var t=0;
-  for(var i=0;i<m.length;i++){
-    h+='<div class=kc><div class=kv>'+m[i].n+'</div><div class=kl>'+m[i].tag+'</div></div>';
-    t+=m[i].n;
-  }
+  for(var i=0;i<m.length;i++){h+='<div class=kc><div class=kv>'+m[i].n+'</div><div class=kl>'+m[i].tag+'</div></div>';t+=m[i].n;}
   d.getElementById('kpiBar').innerHTML=h;
   d.getElementById('totalSig').textContent=t+' signals';
 }
-
 R(d.getElementById('maG'),ma,'M&A','ma');
 R(d.getElementById('stG'),st,'Strategy','st');
 R(d.getElementById('acG'),ac,'Accreditation','ac');
-R(d.getElementById('riskG'),risk,'Risk','risk');
+R(d.getElementById('riskG'),rsk,'Risk','risk');
 R(d.getElementById('investG'),invest,'Investment','ac');
 R(d.getElementById('finG'),fin,'FY2025','st');
-buildKPI();
+KPI();
 })();
 </script>
 </body>
