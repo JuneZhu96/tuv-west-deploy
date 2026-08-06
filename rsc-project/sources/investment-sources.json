@@ -1,0 +1,48 @@
+{
+  "module": "Investment_重大投资",
+  "version": "FINAL_LOCKED_v2",
+  "lockedDate": "2026-08-06",
+  "totalSignals": 14,
+  "scope": "仅含capex/设施建设/研发投资，不含并购资金/融资",
+  "sources": {
+    "L1_annualReports": {
+      "description": "公司年报/业绩公告——capex第一来源",
+      "priority": "HIGH",
+      "channels": ["各公司Investor Relations页", "SEC EDGAR(US上市)", "Euronext(LSE/泛欧)"]
+    },
+    "L1_fwdGuidance": {
+      "description": "前瞻capex指引",
+      "priority": "HIGH", 
+      "example": "Intertek FY2026 capex £150-160M"
+    },
+    "L2_facilityPress": {
+      "description": "新设施落成/开工新闻稿",
+      "priority": "HIGH",
+      "channels": ["PRNewswire", "BusinessWire", "GlobeNewswire", "各公司Newsroom"]
+    },
+    "L3_regionalBiz": {
+      "description": "区域商业媒体——投资落地报道",
+      "priority": "MEDIUM",
+      "channels": ["Talk Business & Politics(AR)", "Plastics Today", "Food Safety Magazine", "Cincinnati Business Courier", "Nikkei(日本)"]
+    },
+    "L4_govEcon": {
+      "description": "政府经济招商——吸引TIC投资公告",
+      "priority": "MEDIUM",
+      "channels": ["Michigan Governor Office", "China Daily", "地方招商局", "Area Development Magazine", "Business Facilities"]
+    },
+    "L5_investorDocs": {
+      "description": "资本巿场日/投资者演讲",
+      "priority": "LOW",
+      "channels": ["公司Investor页-Presentations", "Q4 Earnings Call Transcripts"]
+    },
+    "L6_industryMedia": {
+      "description": "行业垂直媒体",
+      "priority": "LOW",
+      "channels": ["Automotive Testing Technology", "Medical Device Network", "PV Magazine", "Windpower Monthly"]
+    }
+  },
+  "searchQueries": {
+    "EN": ["\"opens new\" laboratory facility TIC 2026", "capex investment million testing lab 2025 annual results"],
+    "CN": ["检测 认证 实验室 开业 2026 投资 建设"]
+  }
+}
