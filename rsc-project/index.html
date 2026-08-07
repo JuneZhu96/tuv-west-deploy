@@ -1,156 +1,110 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>RSC — TÜV Rheinland</title>
+<title>BSA RSC - TUV Rheinland</title>
 <style>
-:root{--blue:#0071B9;--blue10:#EAEEF8;--green:#009537;--orange:#EB971B;--muted:#C3C5C7;--bg:#F5F7FA;--card:#fff;--border:#ECECEC}
+:root{--blue:#0071B9;--dark:#0A1628;--bg:#F5F7FA;--card:#fff;--border:#ECECEC;--muted:#898B8D;--green:#009537;--orange:#EB971B;--bl10:#EAEEF8;--gn10:#C4E0C1;--or10:#FAE1BE}
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Arial,Helvetica,sans-serif;background:var(--bg);font-size:14px;line-height:1.5}
-.hero{background:linear-gradient(135deg,#0A1628,rgba(0,113,185,0.85));color:#fff;padding:32px 24px 0;position:relative;overflow:hidden}
-.hero h1{font:700 24px Arial}.hero .sub{font-size:13px;opacity:.7;margin:6px 0 16px}
-.hero .meta{display:flex;gap:20px;font-size:12px;opacity:.8;padding-bottom:32px}
-.hero .wave{position:absolute;bottom:0;left:0;width:100%;height:24px}
-.layout{display:flex;max-width:1300px;margin:0 auto}
-.sidebar{width:170px;flex-shrink:0;padding:20px 12px;position:sticky;top:0;height:100vh;overflow-y:auto;border-right:1px solid var(--border);background:var(--card)}
-.sidebar a{display:block;padding:7px 10px;margin-bottom:3px;border-radius:4px;font-size:12px;color:#333;text-decoration:none}
-.sidebar a:hover,.sidebar a.active{background:var(--blue10);color:var(--blue);font-weight:700}
-.sidebar .slabel{font:400 10px Arial;color:var(--muted);text-transform:uppercase;letter-spacing:.5px;padding:10px 10px 4px}
-.main{flex:1;min-width:0;padding:0 20px}
-.kpi{display:flex;gap:10px;margin:16px 0;flex-wrap:wrap}
-.kc{background:var(--card);border:1px solid var(--border);border-radius:6px;padding:14px 18px;text-align:center;flex:1;min-width:100px}
-.kv{font:700 24px Arial;color:var(--blue)}.kl{font-size:10px;color:var(--muted);text-transform:uppercase}
-.sec{margin:20px 0}
-.sec h2{font:700 16px Arial;margin-bottom:4px}
-.desc{font-size:11px;color:var(--muted);margin-bottom:12px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
-.card{background:var(--card);border:1px solid var(--border);border-radius:6px;padding:14px}
-.card h3{font:700 13px Arial;margin-bottom:6px}
-.card p{font-size:12px;color:#555;margin-bottom:8px}
-.tag{display:inline-block;font:400 10px Arial;padding:2px 6px;border-radius:3px;text-transform:uppercase}
-.tag.ma{background:var(--blue10);color:var(--blue)}
-.tag.st{background:#C4E0C1;color:var(--green)}
-.tag.ac{background:var(--blue10);color:var(--blue)}
-.tag.risk{background:#FAE1BE;color:var(--orange)}
-.src{font-size:10px;color:var(--muted);border-top:1px solid var(--border);padding-top:6px}
-.src a{color:var(--blue);text-decoration:none}
-.footer{text-align:center;color:var(--muted);font-size:10px;padding:24px;border-top:1px solid var(--border);margin-top:20px}
-@media(max-width:768px){.layout{flex-direction:column}.sidebar{width:100%;height:auto;position:static;display:flex;gap:4px;overflow-x:auto;border-right:none;border-bottom:1px solid var(--border);padding:10px}.sidebar a{white-space:nowrap;flex-shrink:0;font-size:11px}.sidebar .slabel{display:none}.main{padding:0 10px}.hero{padding:20px 10px 0}.hero h1{font-size:18px}.grid{grid-template-columns:1fr}}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:#222;font-size:14px;line-height:1.6}
+.hero{background:linear-gradient(135deg,var(--dark),rgba(0,113,185,0.85));color:#fff;padding:40px 24px 0;position:relative;overflow:hidden}
+.hero h1{font:700 26px Arial}.hero .sub{font-size:13px;opacity:.8;margin:8px 0 20px}
+.hero .meta{display:flex;gap:24px;font-size:12px;opacity:.7;padding-bottom:44px;flex-wrap:wrap}
+.hero .meta b{font-weight:700;opacity:1}.hero .wave{position:absolute;bottom:0;left:0;width:100%;height:28px}
+.layout{max-width:1200px;margin:0 auto;display:flex}
+.sidebar{width:180px;flex-shrink:0;padding:20px 0;position:sticky;top:0;height:100vh;overflow-y:auto;border-right:1px solid var(--border);background:var(--card);z-index:10}
+.sidebar .shead{font:700 11px Arial;color:var(--blue);letter-spacing:1px;padding:0 14px 12px;border-bottom:1px solid var(--border);margin-bottom:8px}
+.sidebar a{display:flex;justify-content:space-between;align-items:center;padding:7px 14px;margin:1px 0;font-size:12px;color:#555;text-decoration:none;border-radius:6px;transition:all .15s}
+.sidebar a:hover,.sidebar a.active{background:var(--bl10);color:var(--blue);font-weight:700}
+.sidebar a .n{font-size:10px;color:var(--muted);background:var(--bg);padding:1px 7px;border-radius:10px}
+.main{flex:1;min-width:0;padding:0 24px 40px}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(90px,1fr));gap:8px;margin:24px 0}
+.kc{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:14px 10px;text-align:center;transition:all .2s}
+.kc:hover{transform:translateY(-2px);box-shadow:0 4px 12px rgba(0,0,0,.06)}
+.kv{font:700 26px Arial}.kl{font:10px Arial;color:var(--muted);letter-spacing:.3px;margin-top:2px}
+.sec{margin:32px 0;scroll-margin-top:20px}
+.sh{display:flex;align-items:baseline;gap:10px;padding-bottom:10px;border-bottom:2px solid var(--border);margin-bottom:12px}
+.sh h2{font:700 17px Arial}.badge{font:700 10px Arial;padding:2px 10px;border-radius:12px;letter-spacing:.5px}
+.badge.ma{background:var(--bl10);color:var(--blue)}.badge.st{background:var(--gn10);color:var(--green)}.badge.ri{background:var(--or10);color:var(--orange)}
+.sd{font-size:12px;color:var(--muted);margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:16px 18px;transition:all .18s;animation:fi .4s ease both}
+@keyframes fi{0%{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.card:hover{border-color:var(--blue);box-shadow:0 4px 16px rgba(0,113,185,.08)}
+.card h3{font:700 13px Arial;line-height:1.45;margin-bottom:8px;color:#111}
+.card p{font-size:12px;color:#666;line-height:1.6;margin-bottom:10px}
+.card .src{font-size:10px;color:var(--muted);border-top:1px solid var(--border);padding-top:8px;margin-top:4px}
+.card .src a{color:var(--blue);text-decoration:none}
+.tag{display:inline-block;font:700 9px Arial;padding:2px 7px;border-radius:3px;letter-spacing:.5px;margin-right:8px}
+.tag.ma{background:var(--bl10);color:var(--blue)}.tag.st,.tag.ac{background:var(--gn10);color:var(--green)}.tag.ri{background:var(--or10);color:var(--orange)}.tag.re{background:var(--bl10);color:var(--blue)}
+.ft{text-align:center;color:var(--muted);font-size:11px;padding:32px 24px;border-top:1px solid var(--border);margin-top:20px}
+.ft b{color:var(--blue)}
+@media(max-width:768px){.layout{flex-direction:column}.sidebar{width:100%;height:auto;position:static;overflow-x:auto;border-right:none;border-bottom:1px solid var(--border);padding:8px 6px}.sidebar a{display:inline-block;white-space:nowrap;font-size:11px;padding:5px 10px;margin:2px}.sidebar .shead,.sidebar a .n{display:none}.main{padding:0 12px 30px}.hero{padding:24px 12px 0}.hero h1{font-size:20px}.grid{grid-template-columns:1fr}.kpi{grid-template-columns:repeat(3,1fr)}.badge{display:none}}
 </style>
-</head>
 <body>
 <div class="hero">
-  <h1>BSA RSC Management Intelligence</h1>
-  <div class="sub">Competitor Intelligence · Strategy Watch · Regulatory Monitor</div>
-  <div class="meta"><span>2026-08-07</span><span id="totalSig">0 signals</span><span>20+ sources</span></div>
-  <svg class="wave" viewBox="0 0 1200 24" preserveAspectRatio="none"><path d="M0,12 Q300,0 600,12 T1200,12 L1200,24 L0,24 Z" fill="#F5F7FA"/></svg>
+  <div class="hero-in" style="max-width:1200px;margin:0 auto">
+    <h1>BSA RSC Management Intelligence</h1>
+    <div class="sub">Competitor Intelligence · Strategy Watch · Regulatory Monitor</div>
+    <div class="meta"><b id="ts">0 signals</b><span>11 modules</span><span>2026-08-07</span><span>50+ sources</span></div>
+  </div>
+  <div class="wave"><svg viewBox="0 0 1200 30" preserveAspectRatio="none"><path d="M0,15 Q300,0 600,15 T1200,15 L1200,30 L0,30 Z" fill="#F5F7FA"/></svg></div>
 </div>
 <div class="layout">
-<div class="sidebar">
-  <div class="slabel">Modules</div>
-  <a href="#ma" class="active">M&A Activity</a>
-  <a href="#st">Strategy Release</a>
-  <a href="#ac">New Accreditations</a>
-  <a href="#risk">Risk & Incidents</a>
-  <a href="#invest">Major Investments</a>
-  <a href="#fin">Financial Scoreboard</a>
-  <a href="#people">Personnel Changes</a>
-  <a href="#sanctions">Major Sanctions</a>
-  <a href="#events">Industry Events</a>
-  <a href="#tender">Tender Intelligence</a>
-  <a href="#reg">Regulatory Watch</a>
-</div>
+<div class="sidebar" id="sb"><div class="shead">MODULES</div></div>
 <div class="main">
 <div class="kpi" id="kpiBar"></div>
-<div class="sec" id="ma"><h2>M&A Activity Monitor</h2><div class="desc">Mergers · Acquisitions · Platform builds</div><div class="grid" id="maG"></div></div>
-<div class="sec" id="st"><h2>Strategy Release & Update</h2><div class="desc">Corporate strategy · Portfolio rotation · 25 companies + 4 industry bodies</div><div class="grid" id="stG"></div></div>
-<div class="sec" id="ac"><h2>New Accreditations & Services</h2><div class="desc">Certifications · Lab openings · Service launches</div><div class="grid" id="acG"></div></div>
-<div class="sec" id="risk"><h2>Risk & Incidents</h2><div class="desc">Regulatory sanctions · Scandals · Compliance failures</div><div class="grid" id="riskG"></div></div>
-<div class="sec" id="invest"><h2>Major Investments</h2><div class="desc">Facility expansion · Capex · Regional growth</div><div class="grid" id="investG"></div></div>
-<div class="sec" id="fin"><h2>Financial Scoreboard</h2><div class="desc">FY2025 annual results · Revenue · Margin · Growth</div><div class="grid" id="finG"></div></div>
-
-<div class="sec" id="people">
-  <h2>Personnel Changes</h2>
-  <div class="desc">CEO appointments · Board changes · Executive moves · Leadership transitions</div>
-  <div class="grid" id="peopleG"></div>
-</div>
-
-
-
-<div class="sec" id="sanctions">
-  <h2>Major Sanctions</h2>
-  <div class="desc">CNCA/CNAS enforcement · SAMR inspections · Accreditation withdrawals</div>
-  <div class="grid" id="sanctionsG"></div>
-</div>
-<div class="sec" id="events">
-  <h2>Industry Events</h2>
-  <div class="desc">TIC Summit · World Accreditation Day · IEC · EA · Global ACI</div>
-  <div class="grid" id="eventsG"></div>
-</div>
-
-
-
-<div class="sec" id="tender">
-  <h2>Tender Intelligence</h2>
-  <div class="desc">Multi-platform procurement data · International TIC market share · Consulting benchmark</div>
-  <div class="grid" id="tenderG"></div>
-</div>
-
-<!-- Regulatory -->
-<div class="sec" id="reg"><h2>Regulatory Watch</h2><div class="desc">CNCA/CNAS · TIC Council · New regulations</div><div class="grid" id="regG"></div></div>
+<div class="sec" id="ma"><div class="sh"><h2>M&A Activity Monitor</h2><span class="badge ma">35</span></div><div class="sd">Mergers · Acquisitions · PE platform builds</div><div class="grid" id="maG"></div></div>
+<div class="sec" id="st"><div class="sh"><h2>Strategy Release &amp; Update</h2><span class="badge st">19</span></div><div class="sd">Corporate strategy · Portfolio moves · 25 organizations</div><div class="grid" id="stG"></div></div>
+<div class="sec" id="ac"><div class="sh"><h2>New Accreditations &amp; Services</h2><span class="badge st">23</span></div><div class="sd">Certifications · Lab openings · Service launches</div><div class="grid" id="acG"></div></div>
+<div class="sec" id="risk"><div class="sh"><h2>Risk &amp; Incidents</h2><span class="badge ri">12</span></div><div class="sd">Company scandals · Compliance failures · Safety incidents</div><div class="grid" id="riskG"></div></div>
+<div class="sec" id="invest"><div class="sh"><h2>Major Investments</h2><span class="badge st">14</span></div><div class="sd">Facility expansion · Capex · Regional growth</div><div class="grid" id="investG"></div></div>
+<div class="sec" id="fin"><div class="sh"><h2>Financial Scoreboard</h2><span class="badge st">10</span></div><div class="sd">FY2025 results · Revenue · Margin · Growth</div><div class="grid" id="finG"></div></div>
+<div class="sec" id="people"><div class="sh"><h2>Personnel Changes</h2><span class="badge st">11</span></div><div class="sd">CEO appointments · Board changes · Executive moves</div><div class="grid" id="peopleG"></div></div>
+<div class="sec" id="sanctions"><div class="sh"><h2>Major Sanctions</h2><span class="badge ri">12</span></div><div class="sd">CNCA/CNAS enforcement · SANR inspections · Accreditation actions</div><div class="grid" id="sanctionsG"></div></div>
+<div class="sec" id="events"><div class="sh"><h2>Industry Events</h2><span class="badge st">10</span></div><div class="sd">TIC Summit · World Accreditation Day · ANAB Symposium</div><div class="grid" id="eventsG"></div></div>
+<div class="sec" id="tender"><div class="sh"><h2>Tender Intelligence</h2><span class="badge ri">11</span></div><div class="sd">Multi-platform procurement · jianyu360 + bidcenter</div><div class="grid" id="tenderG"></div></div>
+<div class="sec" id="reg"><div class="sh"><h2>Regulatory Watch</h2><span class="badge ma">16</span></div><div class="sd">EU AI Act · ISO standards · TIC Council · CNCA regulations</div><div class="grid" id="regG"></div></div>
 </div></div>
-<div class="footer">TÜV Rheinland BS.A · RSC Management Intelligence · Powered by Hermes AI Pipeline</div>
+<div class="ft"><b>TUV Rheinland BS.A West</b> · RSC Management Intelligence · 50+ global sources</div>
 
-<script>var d=document;var m=[];</script>
-<script src="data/ma.js?v=1785988656"></script>
-<script src="data/st.js?v=1785988656"></script>
-<script src="data/ac.js?v=1785988656"></script>
-<script src="data/rsk.js?v=1785988656"></script>
-<script src="data/invest.js?v=1785988656"></script>
-<script src="data/people.js"></script>
-<script src="data/fin.js"></script>
-<script src="data/people.js?v=1785988656"></script>
-<script src="data/reg.js?v=1785988656"></script>
-<script src="data/sanctions.js?v=1785988656"></script>
-<script src="data/tender.js"></script>
-<script src="data/events.js?v=1785988656"></script>
-<script src="data/people.js"></script>
-<script src="data/fin.js?v=1785988656"></script>
-<script src="data/people.js?v=1785988656"></script>
-<script src="data/reg.js?v=1785988656"></script>
-<script src="data/sanctions.js?v=1785988656"></script>
-<script src="data/tender.js"></script>
-<script src="data/events.js?v=1785988656"></script>
+<script>var d=document;</script>
+<script src="data/ma.js?v=7"></script><script src="data/st.js?v=7"></script><script src="data/ac.js?v=7"></script>
+<script src="data/rsk.js?v=7"></script><script src="data/invest.js?v=7"></script><script src="data/people.js?v=7"></script>
+<script src="data/fin.js?v=7"></script><script src="data/reg.js?v=7"></script><script src="data/sanctions.js?v=7"></script>
+<script src="data/tender.js?v=7"></script><script src="data/events.js?v=7"></script>
 <script>
 (function(){
-
-function R(g,data,tag,cls){
-  if(!g||!data||!data.length)return;
-  g.innerHTML=data.map(function(x){
-    var h=x.u.replace(/^https?:\/\//,'').split('/')[0];
-    return '<div class=card><div class=head><h3>'+x.h+'</h3><span class=tag '+cls+'>'+tag+'</span></div><p>'+x.s+'</p><div class=src><a href='+x.u+' target=_blank>'+h+'</a></div></div>';
+var q=function(id){return d.getElementById(id)};
+var M=[{id:'ma',t:'M&A'},{id:'st',t:'Strategy'},{id:'ac',t:'Accred'},{id:'risk',t:'Risk'},{id:'invest',t:'Invest'},{id:'fin',t:'Financial'},{id:'people',t:'People'},{id:'sanctions',t:'Sanctions'},{id:'events',t:'Events'},{id:'tender',t:'Tender'},{id:'reg',t:'Regulatory'}];
+var sb=q('sb');
+sb.innerHTML+='<div class=shead>MODULES</div>'+M.map(function(m){return'<a href=#'+m.id+'>'+m.t+'<span class=n id=n_'+m.id+'></span></a>'}).join('');
+function R(g,d,t,c,i){
+  if(!g||!d||!d.length)return;
+  g.innerHTML=d.map(function(x,j){
+    var u=x.u?x.u.replace(/^https?:\\/\\//,'').split('/')[0]:'';
+    return'<div class=card style=animation-delay:'+(j*.03)+'s><h3>'+x.h+'</h3><p>'+x.s+'</p><span class=tag '+c+'>'+t+'</span>'+(u?'<span class=src><a href='+x.u+' target=_blank>'+u+'</a></span>':'')+'</div>';
   }).join('');
-  m.push({tag:tag,n:data.length});
+  var n=q('n_'+M[i].id);if(n)n.textContent=d.length;
 }
 function KPI(){
-  var h='';var t=0;
-  for(var i=0;i<m.length;i++){h+='<div class=kc><div class=kv>'+m[i].n+'</div><div class=kl>'+m[i].tag+'</div></div>';t+=m[i].n;}
-  d.getElementById('kpiBar').innerHTML=h;
-  d.getElementById('totalSig').textContent=t+' signals';
+  var h='',t=0;
+  for(var i=0;i<M.length;i++){
+    var n=q('n_'+M[i].id),c=n?parseInt(n.textContent)||0:0;t+=c;
+    h+='<div class=kc><div class=kv>'+c+'</div><div class=kl>'+M[i].t+'</div></div>';
+  }
+  q('kpiBar').innerHTML=h;q('ts').textContent=t+' signals';
 }
-R(d.getElementById('maG'),ma,'M&A','ma');
-R(d.getElementById('stG'),st,'Strategy','st');
-R(d.getElementById('acG'),ac,'Accreditation','ac');
-R(d.getElementById('riskG'),rsk,'Risk','risk');
-R(d.getElementById('investG'),invest,'Investment','ac');
-R(d.getElementById('finG'),fin,'FY2025','st');
-R(d.getElementById('peopleG'),ppl,'People','ac');
-R(d.getElementById('sanctionsG'),san,'Sanctions','risk');
-R(d.getElementById('eventsG'),evt,'Events','st');
-R(d.getElementById('tenderG'),bd,'Tender','risk');
-R(d.getElementById('regG'),reg,'Regulatory','risk');
+var D=[ma,st,ac,rsk,invest,ppl,fin,reg,san,bd,evt];
+var T=['M&A','Strategy','Accred','Risk','Invest','People','FY2025','Regulatory','Sanctions','Tender','Events'];
+var C=['ma','st','st','ri','st','st','st','re','ri','ri','re'];
+var G=['maG','stG','acG','riskG','investG','peopleG','finG','regG','sanctionsG','tenderG','eventsG'];
+for(var i=0;i<M.length;i++)R(q(G[i]),D[i],T[i],C[i],i);
 KPI();
+window.addEventListener('scroll',function(){
+  var ss=d.querySelectorAll('.sec'),ls=d.querySelectorAll('.sidebar a'),y=window.scrollY+140;
+  for(var i=ss.length-1;i>=0;i--){if(ss[i].offsetTop<=y){ls.forEach(function(l){l.classList.remove('active')});if(ls[i])ls[i].classList.add('active');break;}}
+},{passive:true});
 })();
 </script>
 </body>
